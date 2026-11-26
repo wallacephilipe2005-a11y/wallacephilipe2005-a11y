@@ -2,7 +2,7 @@
 
 Técnico em TI e graduando em Engenharia de Software, com atuação atual no Suporte Técnico N1 da Vero Internet.
 
-No dia a dia, diagnostico redes, administro ambientes Linux e desenvolvo extensões de navegador e scripts em JavaScript, HTML e CSS para automatizar processos e agilizar atendimentos.
+No dia a dia, faço diagnósticos de redes, administro ambientes Linux e desenvolvo extensões de navegador e scripts em JavaScript, HTML e CSS para automatizar processos e agilizar atendimentos.
 
 ## Tecnologias
 
